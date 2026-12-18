@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kuarto Café · el Nuevo Kuarto en Núñez</title>
+<meta property="og:image" content="https://kuarto-cafe.vercel.app/img/og.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Kuarto Café: Nos mudamos. El café, igual. Crisólogo Larralde 1917, Núñez">
+<meta property="og:url" content="https://kuarto-cafe.vercel.app/">
+<meta property="og:title" content="Kuarto Café · el Nuevo Kuarto en Núñez">
+<meta property="og:description" content="Café de especialidad y cosas ricas. Carta, café en grano para pedir y cómo llegar.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kuarto Café">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://kuarto-cafe.vercel.app/img/og.jpg?v=1">
+<meta name="description" content="Kuarto, café de especialidad en Crisólogo Larralde 1917, Núñez. Pastelería, laminados, café en grano Puerto Blest por 250 g, pet friendly. L a V 7:30 a 12:30 hs y 15:30 a 19:30 hs, sábados 9:00 a 18:00 hs.">
+<meta name="theme-color" content="#A3482A">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/ubuntu-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/patrick-hand-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  (function(){var d=document.documentElement;d.classList.add('js');
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches && !/intro=0/.test(location.search)) d.classList.add('con-intro');})();
+</script>
+<link rel="preload" as="image" href="img/024-s.webp" imagesrcset="img/024-s.webp 720w, img/024.webp 1400w" imagesizes="(min-width:1024px) 52vw, 92vw" fetchpriority="high">
+<link rel="stylesheet" href="kit/kit.css?v=1">
+<link rel="stylesheet" href="css/fuentes.css?v=1">
+<link rel="stylesheet" href="css/kuarto.css?v=1">
+</head>
+<body>
+
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro-marca">
+    <span class="logo intro-logo"></span>
+    <span class="iconos intro-iconos"><i></i><i></i><i></i></span>
+  </div>
+</div>
+
+<header class="banda" id="banda">
+  <a class="banda-logo" href="#top" aria-label="Kuarto, inicio"><span class="logo"></span></a>
+  <span class="banda-iconos" aria-hidden="true"></span>
+  <nav class="banda-acc" aria-label="Principal">
+    <button class="banda-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <button class="banda-pedido" type="button" data-kit-open="carrito" data-kit-target>Tu pedido <b id="cuenta">0</b></button>
+  </nav>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav class="menu-links" aria-label="Secciones">
+    <a href="#juego"><small>¼</small>Completá tu Kuarto</a>
+    <a href="#carta"><small>2/4</small>La carta</a>
+    <a href="#grano"><small>¾</small>Café en grano</a>
+    <a href="#comunidad"><small>4/4</small>Comunidad Kuarto</a>
+    <a href="#ustedes"><small>+</small>Ustedes</a>
+    <a href="#llegar"><small>+</small>Cómo llegar</a>
+  </nav>
+  <div class="menu-pie">
+    <p><b>Crisólogo Larralde 1917 · Núñez</b><br>L a V 7:30 a 12:30 hs y 15:30 a 19:30 hs · Sáb 9:00 a 18:00 hs</p>
+    <p class="estado" data-estado>·</p>
+  </div>
+  <button class="menu-cerrar" type="button" aria-label="Cerrar el menú">×</button>
+</div>
+
+<main id="top">
+
+<!-- ============ HERO · EL PLANO DEL NUEVO KUARTO ============ -->
+<section class="hero hero-a" aria-label="El Nuevo Kuarto">
+  <div class="plano">
+    <div class="cota cota-1" aria-hidden="true"><span>café de especialidad</span></div>
+    <div class="cota cota-2" aria-hidden="true"><span>y cosas ricas</span></div>
+    <div class="cuartos">
+      <figure class="cuarto c-frente">
+        <img src="img/024.webp" srcset="img/024-s.webp 720w, img/024.webp 1400w" sizes="(min-width:1024px) 52vw, 92vw" width="1400" height="1867" alt="Frente del Nuevo Kuarto con el equipo en la ventana take away" fetchpriority="high">
+        <figcaption class="rotulito">el frente</figcaption>
+      </figure>
+      <figure class="cuarto c-barra">
+        <img src="img/072.webp" srcset="img/072-s.webp 720w, img/072.webp 1400w" sizes="(min-width:1024px) 38vw, 46vw" width="1080" height="1918" alt="La barra con la máquina roja y las bolsas de café">
+        <figcaption class="rotulito">la barra</figcaption>
+      </figure>
+      <figure class="cuarto c-vereda">
+        <img src="img/003.webp" srcset="img/003-s.webp 720w, img/003.webp 1400w" sizes="(min-width:1024px) 38vw, 46vw" width="1179" height="1366" alt="Mesa de mosaico en la vereda con cafés y cosas ricas">
+        <figcaption class="rotulito">la vereda</figcaption>
+      </figure>
+      <svg class="muros muros-desk" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,0 H100 V100 H70 M60,100 H0 V0"/>
+        <path d="M56,0 V58 M56,70 V100"/>
+        <path d="M56,50 H74 M86,50 H100"/>
+      </svg>
+      <svg class="muros muros-celu" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,0 H100 V100 H0 V0"/>
+        <path d="M0,63 H38 M50,63 H100"/>
+        <path d="M50,63 V82 M50,94 V100"/>
+      </svg>
+      <svg class="puerta p1" viewBox="0 0 40 40" aria-hidden="true"><path pathLength="1" d="M2,38 V2 A36,36 0 0 1 38,38"/></svg>
+    </div>
+    <div class="rotulo">
+      <div class="rotulo-fila"><span>Plano n.º 1 · El Nuevo Kuarto</span><span>Núñez</span></div>
+      <h1 class="rotulo-tit"><span class="ren"><span>Nos mudamos.</span></span><span class="ren"><span>El café, igual.</span></span></h1>
+      <p class="rotulo-dir">Crisólogo Larralde 1917 <span class="estado" data-estado>·</span></p>
+      <div class="acciones">
+        <a class="btn-kuarto" href="#carta">Ver la carta</a>
+        <a class="btn-cota" href="#llegar"><span>Cómo llegar</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WOW · COMPLETÁ TU KUARTO ============ -->
+<section class="wow" id="juego" aria-labelledby="wow-tit">
+  <div class="wow-cab">
+    <p class="mano wow-volanta">el juego de la casa</p>
+    <h2 id="wow-tit">Completá tu Kuarto</h2>
+    <p class="wow-bajada">Cuatro cuartos en la mesa de mosaico: tu café, algo dulce, algo salado y un ¼ de grano para casa.</p>
+  </div>
+  <div class="wow-escena">
+    <div class="mesa" id="mesa">
+      <svg class="mesa-svg" id="mesa-svg" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+      <div class="plato" id="plato" aria-live="polite"></div>
+    </div>
+    <div class="fichas" id="fichas">
+      <p class="fichas-paso" id="fichas-paso"></p>
+      <div class="fichas-fila" id="fichas-fila" role="group" aria-label="Productos de este cuarto"></div>
+      <div class="molienda" id="molienda" role="radiogroup" aria-label="Molienda"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LA CARTA, COMO SUS HOJAS ============ -->
+<section class="carta-sec" id="carta" aria-labelledby="carta-tit">
+  <div class="sec-cab">
+    <p class="mano volanta">la carta de siempre, ahora en la web</p>
+    <h2 id="carta-tit">Menú</h2>
+    <p class="sec-bajada">Pedí y retirá por la ventana take away.</p>
+  </div>
+  <div class="hojas-sel" role="tablist" aria-label="Hojas de la carta">
+    <button type="button" role="tab" class="hoja-tab is-on" aria-selected="true" data-hoja="tomar">para tomar</button>
+    <button type="button" role="tab" class="hoja-tab" aria-selected="false" data-hoja="acompanar">para acompañar</button>
+  </div>
+  <div class="hojas">
+    <article class="hoja hoja-tomar is-on" data-hoja="tomar">
+      <div class="hoja-banda"><span class="logo"></span></div>
+      <div class="hoja-cuerpo">
+        <header class="hoja-cab"><h3>MENÚ <em>para tomar</em></h3></header>
+        <div class="hoja-carta" id="carta-tomar" data-kit="carta" data-kit-categorias="cafeteria,con-leche,sabor,infusiones,bebidas"></div>
+        <p class="hoja-pie mano">¡animate sin azúcar! · leche deslactosada o de almendras sin costo</p>
+      </div>
+    </article>
+    <article class="hoja hoja-acompanar" data-hoja="acompanar">
+      <div class="hoja-banda"><span class="logo"></span></div>
+      <div class="hoja-cuerpo">
+        <header class="hoja-cab"><h3>MENÚ <em>para acompañar</em></h3></header>
+        <div class="hoja-carta" id="carta-acompanar" data-kit="carta" data-kit-categorias="pasteleria,laminados,saladas,energia,combos,refresca"></div>
+        <div class="compartir" id="compartir"></div>
+        <p class="hoja-pie mano">10% estudiantes y comercio vecino, en efectivo o transferencia</p>
+      </div>
+    </article>
+  </div>
+  <div class="carta-pie">
+    <a class="btn-cota" href="carta/"><span>Ver la carta completa (la del QR)</span></a>
+  </div>
+</section>
+
+<!-- ============ CAFÉ EN GRANO ============ -->
+<section class="grano" id="grano" aria-labelledby="grano-tit">
+  <div class="sec-cab">
+    <p class="mano volanta">para tu casa</p>
+    <h2 id="grano-tit">Café en grano, de a ¼</h2>
+    <p class="sec-bajada">Tostado por Puerto Blest. Paquetes de 250 g y molienda free: elegís en grano, fina, media o gruesa.</p>
+  </div>
+  <div class="bolsas" id="bolsas" data-arrastre></div>
+  <div data-kit="carta" data-kit-categorias="grano,compartir" data-kit-pedir="false" hidden></div>
+  <div class="tips">
+    <p><b>Natural:</b> afrutado, dulce y con cuerpo.</p>
+    <p><b>Lavado:</b> limpio, claro y brillante.</p>
+    <p><b>Honey:</b> dulzura y cuerpo equilibrados.</p>
+  </div>
+</section>
+
+<!-- ============ COMUNIDAD KUARTO ============ -->
+<section class="comunidad" id="comunidad" aria-labelledby="com-tit">
+  <div class="com-tarjeta" aria-hidden="true">
+    <svg viewBox="-100 -100 200 200" class="com-disco" id="com-disco"></svg>
+    <span class="com-n mano">¡te falta un cuarto!</span>
+  </div>
+  <div class="com-txt">
+    <p class="mano volanta">sumá con cada café</p>
+    <h2 id="com-tit">Comunidad Kuarto</h2>
+    <p>Registrate como cliente y sumá puntos con tus consumos. Además, 10% de descuento para estudiantes (de lunes a viernes) y comercio vecino, abonando en efectivo o transferencia.</p>
+    <div class="acciones">
+      <button class="btn-kuarto" type="button" id="abrir-comunidad">Quiero sumarme</button>
+      <a class="btn-cota" href="#llegar"><span>Pasá por el local</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ USTEDES ============ -->
+<section class="ustedes" id="ustedes" aria-labelledby="ust-tit">
+  <div class="sec-cab">
+    <p class="mano volanta">100% pet friendly</p>
+    <h2 id="ust-tit">Ustedes</h2>
+    <p class="sec-bajada">Los de la vereda, los de todos los días y los de cuatro patas.</p>
+  </div>
+  <div class="galeria" data-arrastre>
+    <figure class="g g1"><img src="img/002.webp" srcset="img/002-s.webp 720w, img/002.webp 1400w" sizes="(min-width:1024px) 26vw, 66vw" width="1400" height="1672" alt="Un bulldog francés en la vereda de mosaico" loading="lazy" decoding="async"><figcaption class="mano">habitué</figcaption></figure>
+    <figure class="g g2"><img src="img/016.webp" srcset="img/016-s.webp 720w, img/016.webp 1400w" sizes="(min-width:1024px) 22vw, 66vw" width="1400" height="1587" alt="Un golden saluda en la vereda" loading="lazy" decoding="async"><figcaption class="mano">da la pata</figcaption></figure>
+    <figure class="g g3"><img src="img/066.webp" srcset="img/066-s.webp 720w, img/066.webp 1400w" sizes="(min-width:1024px) 22vw, 66vw" width="1400" height="1750" alt="Un caniche en una silla junto a la mesa de mosaico" loading="lazy" decoding="async"><figcaption class="mano">mesa para uno</figcaption></figure>
+    <figure class="g g4"><img src="img/111.webp" srcset="img/111-s.webp 720w, img/111.webp 1400w" sizes="(min-width:1024px) 22vw, 66vw" width="1400" height="1750" alt="Un bulldog inglés con la lengua afuera" loading="lazy" decoding="async"><figcaption class="mano">¿y mi medialuna?</figcaption></figure>
+    <figure class="g g5"><img src="img/045.webp" srcset="img/045-s.webp 720w, img/045.webp 1400w" sizes="(min-width:1024px) 20vw, 66vw" width="1178" height="2096" alt="Un perro blanco y negro espera en la vereda" loading="lazy" decoding="async"><figcaption class="mano">esperando</figcaption></figure>
+  </div>
+  <div class="resenas">
+    <div class="res-nota"><b>4,9</b><span class="estrellas" aria-hidden="true">★★★★★</span><span>219 reseñas en Google</span></div>
+    <blockquote class="res"><p class="estrellas" aria-label="5 de 5 estrellas">★★★★★ <b>5/5</b></p><p>“Atención súper amable por sus dueños, el café muy rico y tiene el mejor chipá relleno, y una carta muy variada para desayunar y merendar.”</p><cite>Ceci Zamora · Google</cite></blockquote>
+    <blockquote class="res"><p class="estrellas" aria-label="5 de 5 estrellas">★★★★★ <b>5/5</b></p><p>“Muy atentos con los más chiquitos, le ofrecieron una leche saborizada tibia a mi hija que le encantó. ¡Hermoso proyecto, volveremos!”</p><cite>Marcela Recalde · Google</cite></blockquote>
+    <blockquote class="res"><p class="estrellas" aria-label="5 de 5 estrellas">★★★★★ <b>5/5</b></p><p>“Pedimos un iced latte con un scon de queso y un espresso rosso. Todo muy rico. También la atención muy amable.”</p><cite>Delfina Tomasetig · Google</cite></blockquote>
+  </div>
+</section>
+
+<!-- ============ CÓMO LLEGAR ============ -->
+<section class="llegar" id="llegar" aria-labelledby="lle-tit">
+  <div class="lle-info">
+    <p class="mano volanta">el Nuevo Kuarto</p>
+    <h2 id="lle-tit">Cómo llegar</h2>
+    <p class="lle-dir">Crisólogo Larralde 1917<br>Núñez, CABA</p>
+    <p class="estado lle-estado" data-estado>·</p>
+    <dl class="horas">
+      <div><dt>Lunes a viernes</dt><dd>7:30 a 12:30 hs<br>15:30 a 19:30 hs</dd></div>
+      <div><dt>Sábados</dt><dd>9:00 a 18:00 hs</dd></div>
+      <div><dt>Domingos</dt><dd>Cerrado</dd></div>
+    </dl>
+    <p class="lle-extra">Wi‑Fi para tu home office · pet friendly · take away</p>
+    <div class="acciones">
+      <a class="btn-kuarto" href="https://www.google.com/maps/dir/?api=1&amp;destination=-34.5465309,-58.4636084" target="_blank" rel="noopener">Abrir en Google Maps</a>
+      <a class="btn-cota" href="https://wa.me/5491130771959" target="_blank" rel="noopener"><span>Escribinos · 11 3077-1959</span></a>
+    </div>
+  </div>
+  <div class="lle-mapa" data-kit-mapa data-lat="-34.5465309" data-lng="-58.4636084" data-zoom="16" data-nombre="Kuarto Café" data-direccion="Crisólogo Larralde 1917, Núñez" data-filtro="sepia(.22) saturate(.75)" data-globo-alto="64">
+    <template data-kit-mapa-pin><span class="pin"><span class="pin-cab"><i></i></span></span></template>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="pie-banda"><span class="logo"></span><span class="iconos-pie" aria-hidden="true"></span></div>
+  <div class="pie-datos">
+    <p><b>Kuarto Café de especialidad</b><br>Crisólogo Larralde 1917, Núñez</p>
+    <p>L a V 7:30 a 12:30 hs y 15:30 a 19:30 hs<br>Sáb 9:00 a 18:00 hs</p>
+    <p><a href="https://instagram.com/kuartocafe" target="_blank" rel="noopener">@kuartocafe</a><br><a href="https://wa.me/5491130771959" target="_blank" rel="noopener">11 3077-1959</a> · alias kuartocafe</p>
+  </div>
+  <p class="credito">Sitio desarrollado por <a href="https://alejomfernandez.com.ar" target="_blank" rel="noopener">Alejo Martín Fernández</a></p>
+</footer>
+
+<div class="calib" id="calib" hidden>
+  <div class="calib-fondo" data-cerrar></div>
+  <div class="calib-caja" role="dialog" aria-modal="true" aria-labelledby="calib-tit">
+    <button class="calib-x" type="button" data-cerrar aria-label="Cerrar">×</button>
+    <h3 id="calib-tit"></h3>
+    <p class="calib-desc" id="calib-desc"></p>
+    <div id="calib-grupos"></div>
+    <div class="calib-pie"><b id="calib-precio"></b><button class="btn-kuarto" type="button" id="calib-ok">Sumar</button></div>
+  </div>
+</div>
+
+<div class="calib" id="comu" hidden>
+  <div class="calib-fondo" data-cerrar></div>
+  <form class="calib-caja" role="dialog" aria-modal="true" aria-labelledby="comu-tit" id="comu-form">
+    <button class="calib-x" type="button" data-cerrar aria-label="Cerrar">×</button>
+    <h3 id="comu-tit">Sumate a la comunidad Kuarto</h3>
+    <p class="calib-desc">Te anotamos y empezás a sumar puntos con tus consumos. Se manda por WhatsApp al local.</p>
+    <label class="campo">Tu nombre<input id="comu-nombre" name="nombre" autocomplete="given-name" required></label>
+    <label class="campo">Tu WhatsApp<input id="comu-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" required></label>
+    <label class="check"><input type="checkbox" id="comu-est"> Soy estudiante o comercio vecino</label>
+    <div class="calib-pie"><span></span><button class="btn-kuarto" type="submit">Mandar por WhatsApp</button></div>
+  </form>
+</div>
+
+<script src="js/intro.js?v=1"></script>
+<script type="module" src="js/kuarto.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,1031 @@
+{
+ "$schema": "./docs/cliente.schema.json",
+ "id": "kuarto-cafe",
+ "nombre": "Kuarto Café",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "whatsapp": "5491130771959",
+ "instagram": "kuartocafe",
+ "prefijoPedido": "KU",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/logo-oliva.svg",
+  "logoPanel": "img/logo-crema.svg",
+  "logoClaro": "img/logo-crema.svg",
+  "colores": {
+   "fondo": "#F4EEE2",
+   "superficie": "#FBF8F2",
+   "texto": "#1F1D16",
+   "primario": "#A3482A",
+   "acento": "#4E4A24",
+   "borde": "#D8D0BF"
+  },
+  "fuentes": {
+   "titulos": "'Ubuntu', system-ui, sans-serif",
+   "texto": "'Ubuntu', system-ui, sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "redondeada",
+   "sombra": "ninguna",
+   "borde": "2px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": true,
+  "reservas": false,
+  "admin": true,
+  "cartaQR": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "07:30",
+    "12:30"
+   ],
+   [
+    "15:30",
+    "19:30"
+   ]
+  ],
+  "mar": [
+   [
+    "07:30",
+    "12:30"
+   ],
+   [
+    "15:30",
+    "19:30"
+   ]
+  ],
+  "mie": [
+   [
+    "07:30",
+    "12:30"
+   ],
+   [
+    "15:30",
+    "19:30"
+   ]
+  ],
+  "jue": [
+   [
+    "07:30",
+    "12:30"
+   ],
+   [
+    "15:30",
+    "19:30"
+   ]
+  ],
+  "vie": [
+   [
+    "07:30",
+    "12:30"
+   ],
+   [
+    "15:30",
+    "19:30"
+   ]
+  ],
+  "sab": [
+   [
+    "09:00",
+    "18:00"
+   ]
+  ],
+  "dom": []
+ },
+ "pedidos": {
+  "salidas": [
+   "whatsapp",
+   "mercadopago"
+  ],
+  "tipos": [
+   "retiro"
+  ],
+  "minimo": 0,
+  "retiroHoy": {
+   "cadaMin": 15,
+   "prepMin": 10,
+   "asap": true
+  }
+ },
+ "pagos": {
+  "mercadopago": {
+   "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference",
+   "modo": "sandbox"
+  }
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "cafeteria",
+    "nombre": "Café",
+    "bajada": "¡de primera!"
+   },
+   {
+    "id": "con-leche",
+    "nombre": "Con leche",
+    "bajada": "Leche deslactosada o de almendras sin costo"
+   },
+   {
+    "id": "sabor",
+    "nombre": "Toque de sabor",
+    "bajada": "Vainilla · caramel · avellana · pistacho · chocolate · dulce de leche"
+   },
+   {
+    "id": "infusiones",
+    "nombre": "Infusiones y frutas",
+    "bajada": "Chai, negro, verde, oolong, frutos del bosque · frappé"
+   },
+   {
+    "id": "bebidas",
+    "nombre": "Bebidas"
+   },
+   {
+    "id": "pasteleria",
+    "nombre": "Pastelería",
+    "bajada": "Consultá los sabores del día"
+   },
+   {
+    "id": "laminados",
+    "nombre": "Laminados"
+   },
+   {
+    "id": "saladas",
+    "nombre": "Saladas",
+    "bajada": "Adicional rúcula y tomate $ 2.800"
+   },
+   {
+    "id": "energia",
+    "nombre": "Energía natural"
+   },
+   {
+    "id": "combos",
+    "nombre": "Tu café +",
+    "bajada": "Capu, flat o latte · efectivo o transferencia"
+   },
+   {
+    "id": "refresca",
+    "nombre": "Refrescá tu día",
+    "bajada": "Efectivo o transferencia"
+   },
+   {
+    "id": "compartir",
+    "nombre": "Para compartir"
+   },
+   {
+    "id": "grano",
+    "nombre": "Café en grano",
+    "bajada": "Puerto Blest · paquete de 250 g · molienda free"
+   }
+  ],
+  "productos": [
+   {
+    "id": "doppio",
+    "categoria": "cafeteria",
+    "nombre": "Doppio, lungo o americano",
+    "descripcion": "",
+    "precio": null,
+    "variantes": [
+     {
+      "id": "caliente",
+      "nombre": "Caliente",
+      "precio": 5000
+     },
+     {
+      "id": "frio",
+      "nombre": "Frío",
+      "precio": 5500
+     }
+    ]
+   },
+   {
+    "id": "filtrado",
+    "categoria": "cafeteria",
+    "nombre": "Filtrado",
+    "descripcion": "Aeropress, V60 u Origami (otros: Clever, Chemex, Phin). Frío: cold brew.",
+    "precio": null,
+    "foto": "img/c/014.webp",
+    "variantes": [
+     {
+      "id": "caliente",
+      "nombre": "Caliente",
+      "precio": 6600
+     },
+     {
+      "id": "frio",
+      "nombre": "Frío",
+      "precio": 7200
+     }
+    ]
+   },
+   {
+    "id": "cortado",
+    "categoria": "cafeteria",
+    "nombre": "Cortado o capuccino",
+    "descripcion": "1 shot.",
+    "precio": 5500,
+    "foto": "img/c/031.webp",
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "De almendras"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "macchiato",
+    "categoria": "cafeteria",
+    "nombre": "Macchiato o magic",
+    "descripcion": "2 shots.",
+    "precio": 5500,
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "De almendras"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "latte",
+    "categoria": "con-leche",
+    "nombre": "Flat white o latte",
+    "descripcion": "",
+    "precio": null,
+    "foto": "img/c/071.webp",
+    "variantes": [
+     {
+      "id": "caliente",
+      "nombre": "Caliente",
+      "precio": 6000
+     },
+     {
+      "id": "frio",
+      "nombre": "Frío",
+      "precio": 6600
+     }
+    ],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "De almendras"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "latte-doble",
+    "categoria": "con-leche",
+    "nombre": "Latte doble shot",
+    "descripcion": "",
+    "precio": null,
+    "foto": "img/c/070.webp",
+    "etiquetas": [
+     "imperdible"
+    ],
+    "variantes": [
+     {
+      "id": "caliente",
+      "nombre": "Caliente",
+      "precio": 6600
+     },
+     {
+      "id": "frio",
+      "nombre": "Frío",
+      "precio": 7200
+     }
+    ],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "De almendras"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "chocolatada",
+    "categoria": "con-leche",
+    "nombre": "Chocolatada grande",
+    "descripcion": "Para el alma.",
+    "precio": null,
+    "variantes": [
+     {
+      "id": "caliente",
+      "nombre": "Caliente",
+      "precio": 6600
+     },
+     {
+      "id": "frio",
+      "nombre": "Frío",
+      "precio": 6600
+     }
+    ]
+   },
+   {
+    "id": "special-latte",
+    "categoria": "sabor",
+    "nombre": "Special latte",
+    "descripcion": "Latte con el sabor que elijas.",
+    "precio": null,
+    "etiquetas": [
+     "imperdible"
+    ],
+    "variantes": [
+     {
+      "id": "caliente",
+      "nombre": "Caliente",
+      "precio": 6600
+     },
+     {
+      "id": "frio",
+      "nombre": "Frío",
+      "precio": 7200
+     }
+    ],
+    "opciones": [
+     {
+      "id": "sabor",
+      "nombre": "Sabor",
+      "valores": [
+       {
+        "id": "vainilla",
+        "nombre": "Vainilla"
+       },
+       {
+        "id": "caramel",
+        "nombre": "Caramel"
+       },
+       {
+        "id": "avellana",
+        "nombre": "Avellana"
+       },
+       {
+        "id": "pistacho",
+        "nombre": "Pistacho"
+       },
+       {
+        "id": "chocolate",
+        "nombre": "Chocolate"
+       },
+       {
+        "id": "dulce-de-leche",
+        "nombre": "Dulce de leche"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "special-milk",
+    "categoria": "sabor",
+    "nombre": "Special milk",
+    "descripcion": "Sin café.",
+    "precio": null,
+    "variantes": [
+     {
+      "id": "caliente",
+      "nombre": "Caliente",
+      "precio": 6000
+     },
+     {
+      "id": "frio",
+      "nombre": "Frío",
+      "precio": 6600
+     }
+    ],
+    "opciones": [
+     {
+      "id": "sabor",
+      "nombre": "Sabor",
+      "valores": [
+       {
+        "id": "vainilla",
+        "nombre": "Vainilla"
+       },
+       {
+        "id": "caramel",
+        "nombre": "Caramel"
+       },
+       {
+        "id": "avellana",
+        "nombre": "Avellana"
+       },
+       {
+        "id": "pistacho",
+        "nombre": "Pistacho"
+       },
+       {
+        "id": "chocolate",
+        "nombre": "Chocolate"
+       },
+       {
+        "id": "dulce-de-leche",
+        "nombre": "Dulce de leche"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "espresso-orange",
+    "categoria": "sabor",
+    "nombre": "Espresso orange / tonic",
+    "descripcion": "Frío.",
+    "precio": 7700
+   },
+   {
+    "id": "arancello",
+    "categoria": "sabor",
+    "nombre": "Arancello latte",
+    "descripcion": "Con licor de naranja.",
+    "precio": null,
+    "variantes": [
+     {
+      "id": "caliente",
+      "nombre": "Caliente",
+      "precio": 7700
+     },
+     {
+      "id": "frio",
+      "nombre": "Frío",
+      "precio": 8300
+     }
+    ]
+   },
+   {
+    "id": "espresso-kuarto",
+    "categoria": "sabor",
+    "nombre": "Espresso Kuarto",
+    "descripcion": "Americano rosso. Frío.",
+    "precio": 9900
+   },
+   {
+    "id": "te",
+    "categoria": "infusiones",
+    "nombre": "Té en hebras",
+    "descripcion": "+ leche $ 1.200",
+    "precio": null,
+    "variantes": [
+     {
+      "id": "caliente",
+      "nombre": "Caliente",
+      "precio": 5000
+     },
+     {
+      "id": "frio",
+      "nombre": "Frío",
+      "precio": 5500
+     }
+    ]
+   },
+   {
+    "id": "matcha",
+    "categoria": "infusiones",
+    "nombre": "Matcha",
+    "descripcion": "+ leche $ 1.200",
+    "precio": null,
+    "variantes": [
+     {
+      "id": "caliente",
+      "nombre": "Caliente",
+      "precio": 5500
+     },
+     {
+      "id": "frio",
+      "nombre": "Frío",
+      "precio": 6100
+     }
+    ]
+   },
+   {
+    "id": "exprimido",
+    "categoria": "infusiones",
+    "nombre": "Exprimido de fruta",
+    "descripcion": "",
+    "precio": 6000
+   },
+   {
+    "id": "licuado-agua",
+    "categoria": "infusiones",
+    "nombre": "Licuado de fruta al agua",
+    "descripcion": "Frappé.",
+    "precio": 5500
+   },
+   {
+    "id": "licuado-leche",
+    "categoria": "infusiones",
+    "nombre": "Licuado de fruta con leche",
+    "descripcion": "Frappé.",
+    "precio": 6600
+   },
+   {
+    "id": "juguito",
+    "categoria": "bebidas",
+    "nombre": "Juguito Pura Fruta",
+    "descripcion": "",
+    "precio": 2700
+   },
+   {
+    "id": "gaseosa",
+    "categoria": "bebidas",
+    "nombre": "Gaseosa o agua mineral",
+    "descripcion": "",
+    "precio": 3000
+   },
+   {
+    "id": "jugo-eln",
+    "categoria": "bebidas",
+    "nombre": "Jugo natural ELN",
+    "descripcion": "",
+    "precio": 4000
+   },
+   {
+    "id": "scon-dulce",
+    "categoria": "pasteleria",
+    "nombre": "Scon dulce",
+    "descripcion": "",
+    "precio": 3300
+   },
+   {
+    "id": "cookie-ny",
+    "categoria": "pasteleria",
+    "nombre": "Cookie New York",
+    "descripcion": "Choco o red velvet.",
+    "precio": 5000,
+    "foto": "img/c/083.webp",
+    "etiquetas": [
+     "imperdible"
+    ]
+   },
+   {
+    "id": "cookie-sg",
+    "categoria": "pasteleria",
+    "nombre": "Cookie sin gluten",
+    "descripcion": "",
+    "precio": 6600,
+    "etiquetas": [
+     "sintacc"
+    ]
+   },
+   {
+    "id": "budin",
+    "categoria": "pasteleria",
+    "nombre": "Porción de budín",
+    "descripcion": "",
+    "precio": 6000,
+    "foto": "img/c/112.webp",
+    "etiquetas": [
+     "vegano"
+    ]
+   },
+   {
+    "id": "chocodul",
+    "categoria": "pasteleria",
+    "nombre": "Porción chocodul",
+    "descripcion": "",
+    "precio": 7200
+   },
+   {
+    "id": "medialuna",
+    "categoria": "laminados",
+    "nombre": "Medialuna de especialidad",
+    "descripcion": "",
+    "precio": 2500,
+    "foto": "img/c/088.webp"
+   },
+   {
+    "id": "croissant",
+    "categoria": "laminados",
+    "nombre": "Croissant clásico",
+    "descripcion": "",
+    "precio": 3300,
+    "foto": "img/c/036.webp"
+   },
+   {
+    "id": "roll-canela",
+    "categoria": "laminados",
+    "nombre": "Roll de canela",
+    "descripcion": "",
+    "precio": 3800,
+    "foto": "img/c/109.webp"
+   },
+   {
+    "id": "pan-chocolate",
+    "categoria": "laminados",
+    "nombre": "Pan de chocolate",
+    "descripcion": "",
+    "precio": 4400,
+    "etiquetas": [
+     "imperdible"
+    ]
+   },
+   {
+    "id": "cinnamon",
+    "categoria": "laminados",
+    "nombre": "Cinnamon roll",
+    "descripcion": "",
+    "precio": 7200,
+    "foto": "img/c/030.webp"
+   },
+   {
+    "id": "chipa",
+    "categoria": "saladas",
+    "nombre": "Chipá x2 o scon salado",
+    "descripcion": "",
+    "precio": 3800,
+    "foto": "img/c/101.webp"
+   },
+   {
+    "id": "medialuna-jq",
+    "categoria": "saladas",
+    "nombre": "Medialuna con jamón y queso",
+    "descripcion": "",
+    "precio": 4000
+   },
+   {
+    "id": "roll-salado",
+    "categoria": "saladas",
+    "nombre": "Roll salado",
+    "descripcion": "Imperdible el de pesto.",
+    "precio": 7200,
+    "etiquetas": [
+     "vegano"
+    ]
+   },
+   {
+    "id": "chipa-sand",
+    "categoria": "saladas",
+    "nombre": "Chipá sándwich",
+    "descripcion": "Con jamón y queso.",
+    "precio": 6600,
+    "foto": "img/c/069.webp"
+   },
+   {
+    "id": "croissant-crudo",
+    "categoria": "saladas",
+    "nombre": "Croissant con jamón crudo y queso",
+    "descripcion": "",
+    "precio": 7200
+   },
+   {
+    "id": "tostado",
+    "categoria": "saladas",
+    "nombre": "Tostado Kuarto",
+    "descripcion": "",
+    "precio": 7200,
+    "etiquetas": [
+     "imperdible"
+    ]
+   },
+   {
+    "id": "yogurt-fit",
+    "categoria": "energia",
+    "nombre": "Yogurt fit & crunch",
+    "descripcion": "",
+    "precio": 8800
+   },
+   {
+    "id": "smoothie",
+    "categoria": "energia",
+    "nombre": "Yogurt smoothie",
+    "descripcion": "",
+    "precio": 7700
+   },
+   {
+    "id": "pb-toast",
+    "categoria": "energia",
+    "nombre": "PB & banana toast",
+    "descripcion": "Tostada de masa madre con crema de maní, banana y un toque de miel.",
+    "precio": 9900
+   },
+   {
+    "id": "avocado",
+    "categoria": "energia",
+    "nombre": "Avocado toast",
+    "descripcion": "",
+    "precio": 9900
+   },
+   {
+    "id": "combo-scon",
+    "categoria": "combos",
+    "nombre": "Tu café + scon dulce",
+    "descripcion": "",
+    "precio": 8500
+   },
+   {
+    "id": "combo-pan",
+    "categoria": "combos",
+    "nombre": "Tu café + pan de chocolate",
+    "descripcion": "",
+    "precio": 9500
+   },
+   {
+    "id": "combo-medialunas",
+    "categoria": "combos",
+    "nombre": "Tu café + dos medialunas",
+    "descripcion": "",
+    "precio": 10000
+   },
+   {
+    "id": "combo-cookie",
+    "categoria": "combos",
+    "nombre": "Tu café + cookie New York",
+    "descripcion": "Choco o red velvet.",
+    "precio": 10000
+   },
+   {
+    "id": "combo-chocodul",
+    "categoria": "combos",
+    "nombre": "Tu café + porción chocodul",
+    "descripcion": "",
+    "precio": 12000
+   },
+   {
+    "id": "combo-chipa",
+    "categoria": "combos",
+    "nombre": "Tu café + chipá sándwich",
+    "descripcion": "Con jamón y queso.",
+    "precio": 11500,
+    "foto": "img/c/042.webp"
+   },
+   {
+    "id": "combo-chipa-jugo",
+    "categoria": "refresca",
+    "nombre": "Chipá clásico + juguito",
+    "descripcion": "",
+    "precio": 4500
+   },
+   {
+    "id": "combo-cinnamon",
+    "categoria": "refresca",
+    "nombre": "Cinnamon roll + iced latte",
+    "descripcion": "",
+    "precio": 12500
+   },
+   {
+    "id": "combo-medialuna-choco",
+    "categoria": "refresca",
+    "nombre": "Medialuna + chocolatada",
+    "descripcion": "",
+    "precio": 8000
+   },
+   {
+    "id": "combo-vainilla",
+    "categoria": "refresca",
+    "nombre": "Cookie vainilla chips + iced special milk",
+    "descripcion": "",
+    "precio": 10500
+   },
+   {
+    "id": "combo-budin",
+    "categoria": "refresca",
+    "nombre": "Budín + iced special latte",
+    "descripcion": "",
+    "precio": 11500
+   },
+   {
+    "id": "combo-roll",
+    "categoria": "refresca",
+    "nombre": "Roll salado + jugo natural",
+    "descripcion": "",
+    "precio": 10000
+   },
+   {
+    "id": "experiencia",
+    "categoria": "compartir",
+    "nombre": "Experiencia Kuarto para compartir",
+    "descripcion": "Exprimido de naranja, tu café favorito, avocado toast y porción de chocodul.",
+    "precio": 30000,
+    "etiquetas": [
+     "imperdible"
+    ]
+   },
+   {
+    "id": "tolva",
+    "categoria": "grano",
+    "nombre": "Nuestra Tolva",
+    "descripcion": "Nicaragua · Catuaí rojo y amarillo · lavado. Vainilla, miel, avellanas y chocolate con leche. $ 26.000 por transferencia.",
+    "precio": 29000,
+    "foto": "img/c/021.webp",
+    "opciones": [
+     {
+      "id": "molienda",
+      "nombre": "Molienda",
+      "valores": [
+       {
+        "id": "grano",
+        "nombre": "En grano"
+       },
+       {
+        "id": "fina",
+        "nombre": "Fina (espresso, moka, Aeropress)"
+       },
+       {
+        "id": "media",
+        "nombre": "Media (V60, Chemex)"
+       },
+       {
+        "id": "gruesa",
+        "nombre": "Gruesa (prensa francesa, cold brew)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "especiales",
+    "categoria": "grano",
+    "nombre": "Especiales",
+    "descripcion": "House Blend Altura 1, Colombia Castillo o Nicaragua Catuaí. Durazno, té negro, praliné. $ 24.000 por transferencia.",
+    "precio": 27000,
+    "opciones": [
+     {
+      "id": "molienda",
+      "nombre": "Molienda",
+      "valores": [
+       {
+        "id": "grano",
+        "nombre": "En grano"
+       },
+       {
+        "id": "fina",
+        "nombre": "Fina (espresso, moka, Aeropress)"
+       },
+       {
+        "id": "media",
+        "nombre": "Media (V60, Chemex)"
+       },
+       {
+        "id": "gruesa",
+        "nombre": "Gruesa (prensa francesa, cold brew)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fuera-serie",
+    "categoria": "grano",
+    "nombre": "Fuera de serie",
+    "descripcion": "Colombia, Nicaragua y Guatemala. Frutos rojos, cacao, caramelo, naranja dulce. $ 28.000 por transferencia.",
+    "precio": 31000,
+    "foto": "img/c/054.webp",
+    "opciones": [
+     {
+      "id": "molienda",
+      "nombre": "Molienda",
+      "valores": [
+       {
+        "id": "grano",
+        "nombre": "En grano"
+       },
+       {
+        "id": "fina",
+        "nombre": "Fina (espresso, moka, Aeropress)"
+       },
+       {
+        "id": "media",
+        "nombre": "Media (V60, Chemex)"
+       },
+       {
+        "id": "gruesa",
+        "nombre": "Gruesa (prensa francesa, cold brew)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cosecha",
+    "categoria": "grano",
+    "nombre": "Cosecha especial",
+    "descripcion": "Guatemala y Kenia SL28. Naranja, quinotos, arándanos, mora azul. $ 32.000 por transferencia.",
+    "precio": 35000,
+    "foto": "img/c/040.webp",
+    "opciones": [
+     {
+      "id": "molienda",
+      "nombre": "Molienda",
+      "valores": [
+       {
+        "id": "grano",
+        "nombre": "En grano"
+       },
+       {
+        "id": "fina",
+        "nombre": "Fina (espresso, moka, Aeropress)"
+       },
+       {
+        "id": "media",
+        "nombre": "Media (V60, Chemex)"
+       },
+       {
+        "id": "gruesa",
+        "nombre": "Gruesa (prensa francesa, cold brew)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "limitada",
+    "categoria": "grano",
+    "nombre": "Edición limitada",
+    "descripcion": "Guatemala Geisha lavado. Cáscara de naranja, té verde, jazmín. $ 36.000 por transferencia.",
+    "precio": 40000,
+    "opciones": [
+     {
+      "id": "molienda",
+      "nombre": "Molienda",
+      "valores": [
+       {
+        "id": "grano",
+        "nombre": "En grano"
+       },
+       {
+        "id": "fina",
+        "nombre": "Fina (espresso, moka, Aeropress)"
+       },
+       {
+        "id": "media",
+        "nombre": "Media (V60, Chemex)"
+       },
+       {
+        "id": "gruesa",
+        "nombre": "Gruesa (prensa francesa, cold brew)"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "textos": {
+  "carrito": "Tu pedido",
+  "agregar": "Sumar"
+ }
+}
